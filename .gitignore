@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行/构建产物
+logs/
+release/
+_build_work/
+_build_spec/
+build/
+dist/
+*.spec
+
+# 客户数据与临时 Excel（空白模板除外）
+*.xlsx
+!测试报告模板.xlsx
+~$*
+
+# 本地配置 / 日志
+*.log
+.env
+config.local.*
+_test_out/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
